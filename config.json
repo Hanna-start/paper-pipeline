@@ -1,0 +1,152 @@
+{
+  "email": "jwnee2013@gmail.com",
+  "max_results": 100,
+  "outputs_dir": "outputs",
+  "state_db": "state.db",
+  "queries": {
+    "europepmc": {
+      "A 예측·실시간": [
+        "migraine forecasting",
+        "migraine prediction machine learning",
+        "ecological momentary assessment migraine",
+        "premonitory symptoms migraine"
+      ],
+      "B 호르몬·폐경": [
+        "menstrual migraine estrogen",
+        "perimenopausal migraine",
+        "menopause migraine",
+        "estrogen withdrawal migraine"
+      ],
+      "C 경추·신경차단": [
+        "cervicogenic headache",
+        "greater occipital nerve block headache"
+      ],
+      "D 기전": [
+        "cortical spreading depression migraine",
+        "glymphatic sleep migraine"
+      ],
+      "기본(리뷰)": [
+        "migraine AND (review OR survey)"
+      ],
+      "⭐A 트리거vs전구증상": [
+        "migraine premonitory symptoms",
+        "migraine prodrome",
+        "migraine trigger versus premonitory"
+      ],
+      "⭐B 본인데이터화": [
+        "migraine forecasting external validation",
+        "digital headache diary",
+        "wearable migraine prediction",
+        "nociplastic pain biomarker"
+      ],
+      "C 약물과용두통(MOH)": [
+        "medication overuse headache",
+        "triptan overuse",
+        "short-term preventive migraine"
+      ],
+      "⭐D 한국임상·보험·진료": [
+        "migraine epidemiology Korea",
+        "migraine reimbursement"
+      ],
+      "E 호르몬·폐경인과": [
+        "perimenopausal migraine",
+        "menopause hormone therapy migraine trial",
+        "estrogen withdrawal migraine"
+      ],
+      "F 경추·후두신경차단": [
+        "cervicogenic headache",
+        "greater occipital nerve block",
+        "trigeminocervical complex"
+      ]
+    },
+    "pubmed": {
+      "의학": [
+        "perimenopausal migraine AND estrogen",
+        "menstrual migraine AND estrogen withdrawal",
+        "menopause migraine hormone therapy",
+        "premonitory symptoms migraine",
+        "cervicogenic headache AND nerve block"
+      ],
+      "⭐A 트리거vs전구증상": [
+        "migraine premonitory symptoms",
+        "migraine prodrome",
+        "migraine trigger versus premonitory"
+      ],
+      "⭐B 본인데이터화": [
+        "migraine forecasting external validation",
+        "digital headache diary",
+        "wearable migraine prediction",
+        "nociplastic pain biomarker"
+      ],
+      "C 약물과용두통(MOH)": [
+        "medication overuse headache",
+        "triptan overuse",
+        "short-term preventive migraine"
+      ],
+      "⭐D 한국임상·보험·진료": [
+        "migraine epidemiology Korea",
+        "migraine reimbursement"
+      ],
+      "E 호르몬·폐경인과": [
+        "perimenopausal migraine",
+        "menopause hormone therapy migraine trial",
+        "estrogen withdrawal migraine"
+      ],
+      "F 경추·후두신경차단": [
+        "cervicogenic headache",
+        "greater occipital nerve block",
+        "trigeminocervical complex"
+      ]
+    },
+    "arxiv": {
+      "AI": [
+        "all:migraine AND (all:\"machine learning\" OR all:prediction OR all:forecasting)",
+        "all:migraine AND (all:EEG OR all:wearable OR all:classification)",
+        "all:headache AND (all:\"deep learning\" OR all:\"neural network\")"
+      ],
+      "⭐B 본인데이터화": [
+        "all:migraine AND (all:\"external validation\" OR all:\"digital health\" OR all:diary)",
+        "all:headache AND (all:wearable OR all:smartphone OR all:\"mobile health\")"
+      ]
+    },
+    "scienceon": {
+      "국내학술": [
+        "편두통",
+        "턱관절 편두통"
+      ],
+      "⭐A 트리거vs전구증상": [
+        "편두통 전구증상",
+        "편두통 유발인자",
+        "전조 시상하부"
+      ],
+      "⭐B 본인데이터화": [
+        "두통 일기 앱",
+        "편두통 웨어러블",
+        "통증 객관적 지표",
+        "통각가소성 통증"
+      ],
+      "C 약물과용두통(MOH)": [
+        "약물과용두통",
+        "트립탄 과용",
+        "단기 예방요법 두통"
+      ],
+      "⭐D 한국임상·보험·진료": [
+        "한국 편두통 역학",
+        "편두통 건강보험",
+        "CGRP 항체 급여",
+        "만성편두통 산정특례",
+        "편두통 진료지침"
+      ],
+      "E 호르몬·폐경인과": [
+        "폐경 편두통",
+        "폐경 호르몬요법 편두통",
+        "에스트로겐 편두통"
+      ],
+      "F 경추·후두신경차단": [
+        "경추성 두통",
+        "후두신경차단",
+        "삼차신경경부복합체"
+      ]
+    }
+  }
+}

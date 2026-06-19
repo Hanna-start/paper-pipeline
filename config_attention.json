@@ -1,0 +1,118 @@
+{
+  "email": "jwnee2013@gmail.com",
+  "max_results": 100,
+  "outputs_dir": "outputs_attention",
+  "state_db": "state_attention.db",
+  "queries": {
+    "europepmc": {
+      "⭐주의잔류": [
+        "\"attention residue\" AND (multitasking OR interruption OR \"task switching\")",
+        "\"attention residue\" AND Leroy"
+      ],
+      "⭐맥락전환비용": [
+        "\"task switching\" AND cost AND cognitive",
+        "\"context switching\" AND (cognitive OR cognition OR attention)"
+      ],
+      "⭐감독제어": [
+        "\"supervisory control\" AND (human OR operator)",
+        "\"human-automation interaction\"",
+        "\"monitoring multiple\" AND (operator OR automation OR robots OR display)"
+      ],
+      "분할주의": [
+        "\"divided attention\" AND \"cognitive load\""
+      ],
+      "중단·재개": [
+        "\"interruption recovery\" AND (task OR cognitive)",
+        "\"resumption lag\"",
+        "\"task resumption\""
+      ]
+    },
+    "pubmed": {
+      "⭐주의잔류": [
+        "\"attention residue\" AND (multitasking OR interruption OR \"task switching\")",
+        "\"attention residue\" AND Leroy"
+      ],
+      "⭐맥락전환비용": [
+        "\"task switching\" AND cost AND cognitive",
+        "\"context switching\" AND (cognitive OR cognition OR attention)"
+      ],
+      "⭐감독제어": [
+        "\"supervisory control\" AND (human OR operator)",
+        "\"human-automation interaction\"",
+        "\"monitoring multiple\" AND (operator OR automation OR robots OR display)"
+      ],
+      "분할주의": [
+        "\"divided attention\" AND \"cognitive load\""
+      ],
+      "중단·재개": [
+        "\"interruption recovery\" AND (task OR cognitive)",
+        "\"resumption lag\"",
+        "\"task resumption\""
+      ]
+    },
+    "arxiv": {
+      "⭐주의잔류": [
+        "all:\"attention residue\""
+      ],
+      "⭐맥락전환비용": [
+        "all:\"task switching\" AND (all:cognitive OR all:human OR all:operator)"
+      ],
+      "⭐감독제어": [
+        "all:\"supervisory control\" AND (all:human OR all:operator OR all:robot OR all:teleoperation)",
+        "(all:\"human-automation interaction\" OR all:\"human automation\")",
+        "all:\"monitoring multiple\" AND (all:robots OR all:agents OR all:operator OR all:UAV)"
+      ],
+      "분할주의": [
+        "all:\"divided attention\" AND (all:cognitive OR all:human OR all:workload)"
+      ],
+      "중단·재개": [
+        "(all:\"task resumption\" OR all:\"resumption lag\" OR all:\"interruption recovery\") AND (all:human OR all:user OR all:task)"
+      ]
+    },
+    "scienceon": {
+      "⭐주의잔류": [
+        "주의 잔류",
+        "주의 잔여 효과"
+      ],
+      "⭐맥락전환비용": [
+        "과제 전환 비용",
+        "전환 비용"
+      ],
+      "⭐감독제어": [
+        "감독 제어",
+        "인간-자동화 상호작용"
+      ],
+      "분할주의": [
+        "분할 주의",
+        "주의 분산 인지부하"
+      ],
+      "중단·재개": [
+        "작업 중단 회복",
+        "과업 재개"
+      ]
+    },
+    "openalex": {
+      "⭐주의잔류": [
+        "\"attention residue\"",
+        "\"attention residue\" Leroy"
+      ],
+      "⭐맥락전환비용": [
+        "\"task switching\" cost cognitive",
+        "\"context switching\" cognitive"
+      ],
+      "⭐감독제어": [
+        "\"supervisory control\" human automation",
+        "\"human-automation interaction\"",
+        "\"monitoring multiple\" operator automation"
+      ],
+      "분할주의": [
+        "\"divided attention\" \"cognitive load\""
+      ],
+      "중단·재개": [
+        "\"interruption recovery\" task",
+        "\"task resumption\"",
+        "\"resumption lag\""
+      ]
+    }
+  }
+}

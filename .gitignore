@@ -1,0 +1,27 @@
+# === 자격증명 — 절대 커밋 금지 ===
+secrets.txt
+
+# === 개인 수집 자료 & 런타임 DB (개인정보·저작권 보호) ===
+outputs/
+outputs_attention/
+archive/
+downloads/
+*.db
+*.db.bak
+*.bak
+scienceon_arti.xml
+
+# === 참고자료 (KISTI 저작물·대용량) ===
+reference/
+
+# === 로그 / 스크래치 ===
+*.log
+_*.json
+
+# === Python 캐시 ===
+__pycache__/
+*.pyc
+*.pyo
+
+# === 로컬 도구 설정 ===
+.claude/

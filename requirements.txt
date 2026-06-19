@@ -1,0 +1,3 @@
+# Pipeline runtime dependencies
+requests          # HTTP for all source adapters (EPMC/PubMed/arXiv/ScienceON)
+pycryptodome      # provides Crypto.Cipher.AES for scienceon_sample/AES256Util (ScienceON token auth)
