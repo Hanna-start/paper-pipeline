@@ -3,8 +3,8 @@
 > 키워드만 주면 여러 학술 데이터베이스에서 논문을 자동으로 **수집 · 중복제거 · 분류**해 주는 "자동 사서" 파이프라인.
 > A config-driven pipeline that collects, de-duplicates, and classifies academic papers from multiple open scholarly APIs.
 
-비개발자가 [Claude Code](https://claude.com/claude-code)로 만든 개인 학습용 프로젝트입니다.
-전체 설계 · 데이터 흐름 · 연혁 · 용어집은 **[프로젝트_안내서.md](프로젝트_안내서.md)** 를 보세요(비개발자용 상세 안내서).
+[Claude Code](https://claude.com/claude-code)로 만든 개인 학습용 프로젝트입니다.
+전체 설계 · 데이터 흐름 · 연혁 · 용어집은 **[프로젝트_안내서.md](프로젝트_안내서.md)** 를 보세요(설계 배경까지 쉽게 풀어쓴 상세 안내서).
 
 ---
 
@@ -81,7 +81,7 @@ sources.py             # 어댑터: PubMed·arXiv·ScienceON·OpenAlex (공통 �
 scienceon_crypto.py    # ScienceON 토큰용 AES-256 암호화
 config*.json           # 주제별 설정(검색어)
 secrets.txt.example    # 자격증명 양식 → secrets.txt로 복사
-프로젝트_안내서.md       # 비개발자용 종합 안내서
+프로젝트_안내서.md       # 설계·흐름을 쉽게 풀어쓴 종합 안내서
 docs/, CLAUDE.md, CONTEXT.md
 ```
 
