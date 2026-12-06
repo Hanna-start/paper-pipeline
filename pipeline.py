@@ -8,6 +8,7 @@ Scope: collect -> classify/store -> tag trust -> quarantine. Nothing more.
 """
 import concurrent.futures
 import json
+import os
 import re
 import sqlite3
 import time
@@ -18,7 +19,10 @@ import requests
 
 API = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 ROOT = Path(__file__).parent
-UA = {"User-Agent": "migraine-paper-pipeline/0.1 (mailto:jwnee2013@gmail.com)"}
+# 연락처는 공개 저장소에 두지 않는다: config의 email 또는 환경변수 CONTACT_EMAIL
+CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", "")
+UA = {"User-Agent": "migraine-paper-pipeline/0.1"
+      + (f" (mailto:{CONTACT_EMAIL})" if CONTACT_EMAIL else "")}
 
 
 def load_config(path="config.json"):
@@ -52,7 +56,7 @@ def _epmc_get(query, cfg, page_size, cursor):
         "resultType": "core",
         "pageSize": page_size,
         "cursorMark": cursor,
-        "email": cfg["email"],
+        "email": cfg.get("email") or CONTACT_EMAIL,
     }
     for i in range(4):
         try:

@@ -43,7 +43,7 @@ python run.py config_attention.json  # 다른 주제 config
 
 ```jsonc
 {
-  "email": "you@example.com",   // API 예의용 연락처
+  "email": "",                  // API 예의용 연락처. 비워 두면 환경변수 CONTACT_EMAIL 사용
   "max_results": 100,            // 검색어 1개당 목표 수집 건수(모든 소스 공통)
   "outputs_dir": "outputs",      // 결과물 폴더(아웃풋 박스)
   "state_db": "state.db",        // 중복방지 DB 파일

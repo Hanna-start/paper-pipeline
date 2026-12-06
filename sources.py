@@ -5,12 +5,16 @@ existing pipeline.process() (classify -> store -> tag -> quarantine) is reused
 unchanged. Plain requests + stdlib XML (no Biopython/arxiv deps) to match
 pipeline.py.
 """
+import os
 import time
 import xml.etree.ElementTree as ET
 
 import requests
 
-UA = {"User-Agent": "migraine-paper-pipeline/0.2 (mailto:jwnee2013@gmail.com)"}
+# 연락처는 공개 저장소에 두지 않는다: 호출 인자 email 또는 환경변수 CONTACT_EMAIL
+CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", "")
+UA = {"User-Agent": "migraine-paper-pipeline/0.2"
+      + (f" (mailto:{CONTACT_EMAIL})" if CONTACT_EMAIL else "")}
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 
 # Per-request batch sizes for pagination (each API's practical max per call).
@@ -46,8 +50,9 @@ def _epmc_shape(**kw):
 
 
 # --- PubMed (NCBI E-utilities) ----------------------------------------------
-def pubmed_search(query, retmax=25, email="jwnee2013@gmail.com"):
+def pubmed_search(query, retmax=25, email=""):
     """Search PubMed; retmax is the total target, efetch is paginated in batches."""
+    email = email or CONTACT_EMAIL
     es = _retry_get(f"{EUTILS}/esearch.fcgi", headers=UA, timeout=40, params={
         "db": "pubmed", "term": query, "retmode": "json",
         "retmax": retmax, "email": email, "tool": "migraine-pipeline",
@@ -277,8 +282,9 @@ def _parse_scienceon_record(rec):
 OPENALEX_PER_PAGE = 200  # OpenAlex allows up to 200 results per page
 
 
-def openalex_search(query, max_results=25, email="jwnee2013@gmail.com"):
+def openalex_search(query, max_results=25, email=""):
     """Search OpenAlex works; paginate with cursor up to max_results."""
+    email = email or CONTACT_EMAIL
     per_page = min(OPENALEX_PER_PAGE, max_results)
     out, cursor = [], "*"
     while len(out) < max_results and cursor:
